@@ -1,0 +1,16 @@
+{
+  "folder": "humahuaca",
+  "station_id": 102,
+  "polaris_name": "Humahuaca",
+  "name": "Humahuaca",
+  "short_name": "COREBE Humahuaca",
+  "city": "Humahuaca",
+  "province": "Jujuy",
+  "location_label": "Agua Potable Jujuy, Humahuaca, Jujuy",
+  "latitude": -23.2174,
+  "longitude": -65.3467,
+  "elevation_m": 2927,
+  "model": "Estación Automática MET-Sat (COREBE)",
+  "polaris_url": "http://corebe.ddns.net/polaris?guest=JMB",
+  "polaris_table_url": "http://corebe.ddns.net/polaris/viewer/table/102"
+}
