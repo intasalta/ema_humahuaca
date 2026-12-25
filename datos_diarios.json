@@ -60030,21 +60030,21 @@
     "hora_max": "14:00",
     "temp_min": 11.4,
     "hora_min": "07:00",
-    "hum_media": 52.6,
+    "hum_media": 53.2,
     "hum_max": 87.1,
     "hum_min": 23.6,
     "presion_med": 716.2,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "rad_solar_max": 1173.8,
-    "rad_solar_media": 302.8,
-    "et_mm": 5.67,
-    "viento_med": 11.3,
+    "rad_solar_media": 289.1,
+    "et_mm": 5.7,
+    "viento_med": 11.4,
     "viento_max": 25.2,
     "hora_viento_max": "15:00",
     "dir_dom": "SE",
     "grados_calor": 1.4,
-    "grados_frio": 3.8,
-    "registros": 21
+    "grados_frio": 3.9,
+    "registros": 22
   }
 ]
