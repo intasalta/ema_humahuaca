@@ -60054,21 +60054,21 @@
     "hora_max": "16:00",
     "temp_min": 14.2,
     "hora_min": "06:00",
-    "hum_media": 48.5,
+    "hum_media": 48.8,
     "hum_max": 90.6,
     "hum_min": 12.3,
     "presion_med": 716.0,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "rad_solar_max": 1202.5,
-    "rad_solar_media": 362.7,
-    "et_mm": 6.83,
-    "viento_med": 9.3,
+    "rad_solar_media": 347.0,
+    "et_mm": 6.85,
+    "viento_med": 9.2,
     "viento_max": 16.6,
     "hora_viento_max": "17:00",
     "dir_dom": "N",
     "grados_calor": 1.0,
-    "grados_frio": 4.9,
-    "registros": 22
+    "grados_frio": 5.1,
+    "registros": 23
   }
 ]
