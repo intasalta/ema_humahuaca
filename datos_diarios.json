@@ -60126,21 +60126,21 @@
     "hora_max": "15:00",
     "temp_min": 8.7,
     "hora_min": "06:00",
-    "hum_media": 73.2,
+    "hum_media": 72.8,
     "hum_max": 99.7,
     "hum_min": 40.7,
-    "presion_med": 716.9,
+    "presion_med": 716.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "rad_solar_max": 1223.0,
-    "rad_solar_media": 383.6,
-    "et_mm": 5.43,
-    "viento_med": 8.5,
+    "rad_solar_media": 366.0,
+    "et_mm": 5.48,
+    "viento_med": 9.0,
     "viento_max": 24.5,
     "hora_viento_max": "18:00",
     "dir_dom": "S",
-    "grados_calor": 3.4,
+    "grados_calor": 3.5,
     "grados_frio": 1.0,
-    "registros": 20
+    "registros": 21
   }
 ]
