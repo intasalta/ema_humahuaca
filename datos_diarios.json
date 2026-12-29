@@ -60133,14 +60133,14 @@
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "rad_solar_max": 1223.0,
-    "rad_solar_media": 366.0,
-    "et_mm": 5.48,
-    "viento_med": 9.0,
+    "rad_solar_media": 349.4,
+    "et_mm": 5.49,
+    "viento_med": 9.1,
     "viento_max": 24.5,
     "hora_viento_max": "18:00",
     "dir_dom": "S",
-    "grados_calor": 3.5,
+    "grados_calor": 3.7,
     "grados_frio": 1.0,
-    "registros": 21
+    "registros": 22
   }
 ]
