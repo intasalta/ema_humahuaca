@@ -60142,5 +60142,29 @@
     "grados_calor": 4.0,
     "grados_frio": 1.0,
     "registros": 24
+  },
+  {
+    "fecha": "2026-12-29",
+    "temp_media": 13.1,
+    "temp_max": 13.1,
+    "hora_max": "00:00",
+    "temp_min": 13.1,
+    "hora_min": "00:00",
+    "hum_media": 84.8,
+    "hum_max": 84.8,
+    "hum_min": 84.8,
+    "presion_med": 718.9,
+    "lluvia_mm": 0.6,
+    "lluvia_max_horaria": 0.6,
+    "rad_solar_max": 1.6,
+    "rad_solar_media": 1.6,
+    "et_mm": 0.0,
+    "viento_med": 10.4,
+    "viento_max": 10.4,
+    "hora_viento_max": "00:00",
+    "dir_dom": "NNW",
+    "grados_calor": 0.2,
+    "grados_frio": 0.0,
+    "registros": 1
   }
 ]
