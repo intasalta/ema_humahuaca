@@ -60169,26 +60169,26 @@
   },
   {
     "fecha": "2026-12-30",
-    "temp_media": 17.4,
+    "temp_media": 17.2,
     "temp_max": 27.3,
     "hora_max": "14:00",
     "temp_min": 9.9,
     "hora_min": "07:00",
-    "hum_media": 62.3,
+    "hum_media": 62.7,
     "hum_max": 96.6,
     "hum_min": 19.6,
     "presion_med": 717.1,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "rad_solar_max": 1224.7,
-    "rad_solar_media": 372.4,
-    "et_mm": 5.63,
-    "viento_med": 9.3,
+    "rad_solar_media": 356.5,
+    "et_mm": 5.67,
+    "viento_med": 9.7,
     "viento_max": 31.3,
     "hora_viento_max": "16:00",
     "dir_dom": "S",
-    "grados_calor": 2.5,
+    "grados_calor": 2.7,
     "grados_frio": 1.7,
-    "registros": 20
+    "registros": 21
   }
 ]
