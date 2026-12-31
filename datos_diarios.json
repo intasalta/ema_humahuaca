@@ -60190,5 +60190,29 @@
     "grados_calor": 3.6,
     "grados_frio": 1.7,
     "registros": 24
+  },
+  {
+    "fecha": "2026-12-31",
+    "temp_media": 9.7,
+    "temp_max": 9.7,
+    "hora_max": "00:00",
+    "temp_min": 9.7,
+    "hora_min": "00:00",
+    "hum_media": 91.6,
+    "hum_max": 91.6,
+    "hum_min": 91.6,
+    "presion_med": 722.5,
+    "lluvia_mm": 3.7,
+    "lluvia_max_horaria": 3.7,
+    "rad_solar_max": 1.7,
+    "rad_solar_media": 1.7,
+    "et_mm": 0.0,
+    "viento_med": 20.2,
+    "viento_max": 20.2,
+    "hora_viento_max": "00:00",
+    "dir_dom": "S",
+    "grados_calor": 0.4,
+    "grados_frio": 0.0,
+    "registros": 1
   }
 ]
