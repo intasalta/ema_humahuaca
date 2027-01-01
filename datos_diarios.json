@@ -60193,26 +60193,26 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 13.2,
+    "temp_media": 13.1,
     "temp_max": 21.5,
     "hora_max": "15:00",
     "temp_min": 8.1,
     "hora_min": "07:00",
-    "hum_media": 75.9,
+    "hum_media": 76.3,
     "hum_max": 96.4,
     "hum_min": 42.3,
     "presion_med": 721.5,
     "lluvia_mm": 4.1,
     "lluvia_max_horaria": 3.7,
     "rad_solar_max": 1215.2,
-    "rad_solar_media": 306.5,
+    "rad_solar_media": 293.7,
     "et_mm": 4.58,
-    "viento_med": 11.3,
+    "viento_med": 11.2,
     "viento_max": 20.2,
     "hora_viento_max": "00:00",
     "dir_dom": "SSW",
-    "grados_calor": 5.2,
+    "grados_calor": 5.5,
     "grados_frio": 0.3,
-    "registros": 23
+    "registros": 24
   }
 ]
