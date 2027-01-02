@@ -60238,5 +60238,29 @@
     "grados_calor": 5.7,
     "grados_frio": 0.0,
     "registros": 24
+  },
+  {
+    "fecha": "2027-01-02",
+    "temp_media": 9.5,
+    "temp_max": 9.5,
+    "hora_max": "00:00",
+    "temp_min": 9.5,
+    "hora_min": "00:00",
+    "hum_media": 93.3,
+    "hum_max": 93.3,
+    "hum_min": 93.3,
+    "presion_med": 722.7,
+    "lluvia_mm": 0.0,
+    "lluvia_max_horaria": 0.0,
+    "rad_solar_max": 0.6,
+    "rad_solar_media": 0.6,
+    "et_mm": 0.0,
+    "viento_med": 1.8,
+    "viento_max": 1.8,
+    "hora_viento_max": "00:00",
+    "dir_dom": "WNW",
+    "grados_calor": 0.4,
+    "grados_frio": 0.0,
+    "registros": 1
   }
 ]
